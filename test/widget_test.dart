@@ -17,11 +17,11 @@ void main() {
     test('survives a save and load round trip', () {
       final s = Scholarship(
           id: '1',
-          name: 'Stipendium Hungaricum',
-          country: 'Hungary',
+          name: 'Example Scholarship',
+          country: 'Germany',
           deadline: DateTime(2027, 1, 15),
           status: AppStatus.submitted,
-          notes: 'Waiting for nomination');
+          notes: 'Waiting for a reply');
       final back = Scholarship.fromJson(s.toJson());
       expect(back.name, s.name);
       expect(back.status, AppStatus.submitted);
